@@ -9,8 +9,8 @@ window.WEBYSS = {
   mediaUrl: "/images",
   auth: {
     base: "https://auth.decapbridge.com",
-    authorize: "/sites/DOPLNIT-ID-WEBU-Z-DECAPBRIDGE/pkce",
-    token: "/sites/DOPLNIT-ID-WEBU-Z-DECAPBRIDGE/token",
+    authorize: "/sites/361c583b-0a8b-4c84-914f-37841c6633ec/pkce",
+    token: "/sites/361c583b-0a8b-4c84-914f-37841c6633ec/token",
     clientId: ""
   },
   gateway: "https://gateway.decapbridge.com"
